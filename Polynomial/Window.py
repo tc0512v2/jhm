@@ -91,3 +91,7 @@ class MainWindow(QMainWindow):
             """
             win = RichTextWindow(title="jhm>整式>整式的加减", html=html, parent=self)
             win.exec_()
+        if label=="整式加减计算器":
+            from .Calculator import MainWindow
+            self.calculator_window = MainWindow()
+            self.calculator_window.show()
