@@ -83,7 +83,17 @@ class MainWindow(QMainWindow):
                 <h2>1, 什么是移项? </h2>
                 <p>把等式一边的某项变号后移到另一边, 叫移项。</p>
                 <h2>2. 怎样解一元一次方程? </h2>
-                <img src="{IMG_DIR}/lineareq-picture2.png" alt="🖼️" width="300">
+                <img src="{IMG_DIR}/lineareq-picture2.png" alt="🖼️" width="400">
             """
             win = RichTextWindow(title="jhm>一元一次方程>解一元一次方程", html=html, parent=self)
             win.exec_()
+        elif label=="实际问题与一元一次方程":
+            html = """
+                <h2>1. 列方程解应用题的一般步骤是什么</h2>
+                <p>(1)审: 审题, 分析题目中已知什么, 求什么, 明确各数量之间的关系; </p>
+                <p>(2)设: 用x来表示题目中的一个未知数, 用含x的整式来表示其他的未知数; </p>
+                <p>(3)列: 根据题目中的等量关系列出方程; </p>
+                <p>(4)解: 解方程, 求出未知数的值; </p>
+                <p>(5)检: 检验方程的解是否符合问题的实际意义; </p>
+                <p>(6)答: 写出答语。</p>
+            """
