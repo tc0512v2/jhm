@@ -96,6 +96,7 @@ class MainWindow(QMainWindow):
                 <p>(4)解: 解方程, 求出未知数的值; </p>
                 <p>(5)检: 检验方程的解是否符合问题的实际意义; </p>
                 <p>(6)答: 写出答语。</p>
+                <h2>2. 列方程解决实际问题的思想是什么? </h2>
             """
             win = RichTextWindow(title="jhm>一元一次方程>解一元一次方程", html=html, parent=self)
             win.exec_()
