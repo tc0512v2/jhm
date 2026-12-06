@@ -79,10 +79,11 @@ class MainWindow(QMainWindow):
             win = RichTextWindow(title="jhm>一元一次方程>从算式到方程", html=html, parent=self)
             win.exec_()
         elif label=="解一元一次方程":
-            html = """
+            html = f"""
                 <h2>1, 什么是移项? </h2>
                 <p>把等式一边的某项变号后移到另一边, 叫移项。</p>
                 <h2>2. 怎样解一元一次方程? </h2>
+                <img src="{IMG_DIR}/lineareq-picture2.png" alt="🖼️" width="300">
             """
             win = RichTextWindow(title="jhm>一元一次方程>解一元一次方程", html=html, parent=self)
             win.exec_()
