@@ -73,5 +73,5 @@ class MainWindow(QMainWindow):
                 <h2>4. 什么是解方程? </h2>
                 <p>解方程就是求出使方程中等号左右两边相等的未知数的值。</p>
             """
-            win = RichTextWindow(title="jhm>有理数>有理数", html=html, parent=self)
+            win = RichTextWindow(title="jhm>一元一次方程>从算式到方程", html=html, parent=self)
             win.exec_()
