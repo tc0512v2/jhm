@@ -57,6 +57,10 @@ class MainWindow(QMainWindow):
             from Polynomial import Window
             self.polynomial_window = Window.MainWindow()
             self.polynomial_window.show()
+        if label=="一元一次方程":
+            from Lineareq import Window
+            self.lineareq_window = Window.MainWindow()
+            self.lineareq_window.show()
 if __name__ == "__main__":
     app = QApplication(sys.argv)
     window = MainWindow()
