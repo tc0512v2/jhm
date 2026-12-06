@@ -63,7 +63,7 @@ class MainWindow(QMainWindow):
         label = btn.text().replace("\n", "")
         print(f"[[green]INFO [/green]] clicked: `{label}`")
         if label=="从算式到方程":
-            html = """
+            html = f"""
                 <h2>1. 什么是方程? </h2>
                 <p>含有未知数的等式叫作方程。</p>
                 <h2>2. 什么是一元一次方程? </h2>
@@ -74,7 +74,7 @@ class MainWindow(QMainWindow):
                 <p>解方程就是求出使方程中等号左右两边相等的未知数的值。</p>
                 <h2>5. 什么是等式的性质? </h2>
                 <p>性质1: 等式两边加 (或减) 同一个数 (或式子) , 结果仍相等。如果a=b, 那么a±c=b±c。</p>
-                <p>性质2: 等式两边乘同一个数, 或除以同一个不为0的数, 结果仍相等。如果a=b, 那么ac=bc; 如果a=b (c≠0) , 那么</p>
+                <p>性质2: 等式两边乘同一个数, 或除以同一个不为0的数, 结果仍相等。如果a=b, 那么ac=bc; 如果a=b (c≠0) , 那么<img src="{IMG_DIR}/lineareq-picture1.png" alt="🖼️" style="vertical-align:middle;width:16px;height:16px;">。</p>
             """
             win = RichTextWindow(title="jhm>一元一次方程>从算式到方程", html=html, parent=self)
             win.exec_()
