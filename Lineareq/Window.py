@@ -62,3 +62,10 @@ class MainWindow(QMainWindow):
         btn = self.sender()
         label = btn.text().replace("\n", "")
         print(f"[[green]INFO [/green]] clicked: `{label}`")
+        if label=="从算式到方程":
+            html = """
+                <h1>1. 什么是方程? </h1>
+                <p>含有未知数的等式叫作方程。</p>
+            """
+            win = RichTextWindow(title="jhm>有理数>有理数", html=html, parent=self)
+            win.exec_()
