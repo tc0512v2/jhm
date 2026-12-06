@@ -88,7 +88,7 @@ class MainWindow(QMainWindow):
             win = RichTextWindow(title="jhm>一元一次方程>解一元一次方程", html=html, parent=self)
             win.exec_()
         elif label=="实际问题与一元一次方程":
-            html = """
+            html = f"""
                 <h2>1. 列方程解应用题的一般步骤是什么</h2>
                 <p>(1)审: 审题, 分析题目中已知什么, 求什么, 明确各数量之间的关系; </p>
                 <p>(2)设: 用x来表示题目中的一个未知数, 用含x的整式来表示其他的未知数; </p>
@@ -97,6 +97,7 @@ class MainWindow(QMainWindow):
                 <p>(5)检: 检验方程的解是否符合问题的实际意义; </p>
                 <p>(6)答: 写出答语。</p>
                 <h2>2. 列方程解决实际问题的思想是什么? </h2>
+                <img src="{IMG_DIR}/lineareq-picture3.png" alt="🖼️" width="300">
             """
-            win = RichTextWindow(title="jhm>一元一次方程>解一元一次方程", html=html, parent=self)
+            win = RichTextWindow(title="jhm>一元一次方程>实际问题与一元一次方程", html=html, parent=self)
             win.exec_()
