@@ -64,8 +64,13 @@ class MainWindow(QMainWindow):
         print(f"[[green]INFO [/green]] clicked: `{label}`")
         if label=="从算式到方程":
             html = """
-                <h1>1. 什么是方程? </h1>
+                <h2>1. 什么是方程? </h2>
                 <p>含有未知数的等式叫作方程。</p>
+                <h2>2. 什么是一元一次方程? </h2>
+                <p>只含有一个未知数 (元) , 未知数的次数都是1, 等号两边都是整式, 这样的方程叫作一元一次方程。</p>
+                <h2>3. 什么是方程的解? </h2>
+                <p>使方程中等号左右两边相等的未知数的值就是方程的解。</p>
+                <h2>4. 什么是解方程? </h2>
             """
             win = RichTextWindow(title="jhm>有理数>有理数", html=html, parent=self)
             win.exec_()
