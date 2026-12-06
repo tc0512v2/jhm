@@ -25,3 +25,40 @@ class RichTextWindow(QDialog):
         btn = QPushButton("关闭")
         btn.clicked.connect(self.accept)
         layout.addWidget(btn)
+class MainWindow(QMainWindow):
+    def __init__(self):
+        super().__init__()
+        self.setWindowTitle("jhm>一元一次方程")
+        self.resize(800, 600)
+
+        central = QWidget()
+        self.setCentralWidget(central)
+
+        layout = QGridLayout(central)
+        layout.setSpacing(10)  # 同时控制 hgap 和 vgap
+        layout.setContentsMargins(10, 10, 10, 10)
+
+        buttons = [
+            ["从算式到方程", "解一元一次方程"],
+            ["实际问题与一元一次方程", "一元一次方程计算器"]
+        ]
+
+        for r, row in enumerate(buttons):
+            for c, text in enumerate(row):
+                btn = QPushButton(text)
+                btn.setMinimumHeight(285)
+                btn.clicked.connect(self.on_click)
+                layout.addWidget(btn, r, c)
+
+        self.center()
+
+    def center(self):
+        qr = self.frameGeometry()
+        cp = QApplication.desktop().availableGeometry().center()
+        qr.moveCenter(cp)
+        self.move(qr.topLeft())
+
+    def on_click(self):
+        btn = self.sender()
+        label = btn.text().replace("\n", "")
+        print(f"[[green]INFO [/green]] clicked: `{label}`")
