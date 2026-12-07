@@ -97,7 +97,7 @@ class MainWindow(QMainWindow):
                 <p>(5)检: 检验方程的解是否符合问题的实际意义; </p>
                 <p>(6)答: 写出答语。</p>
                 <h2>2. 列方程解决实际问题的思想是什么? </h2>
-                <img src="{IMG_DIR}/lineareq-picture3.png" alt="🖼️" width="375">
+                <img src="{IMG_DIR}/lineareq-picture3.png" alt="🖼️" width="450">
                 <h2>3. 一元一次方程有哪些实际应用? </h2>
                 <h3>(1)等积变换问题</h3>
                 <p>形变积不变, 即物体的形状改变了, 但是所占体积不变, 利用体积相等列式即可。同样地, 等长变换问题, 根据长度不变列式。</p>
@@ -106,7 +106,7 @@ class MainWindow(QMainWindow):
                 <h3>(3)数字问题</h3>
                 <p>要搞清楚数的表示方法: 一个三位数的百位数字为a, 十位数字是b, 个位数字为c (其中a, b, c均为整数, 且1≤a≤9, 0≤b≤9, 0≤c≤9) , 则这个三位数表示为100a+10b+c。</p>
                 <h3>(4)行程问题</h3>
-                <p>常用等量关系: </p>
+                <p>常用等量关系: <img src="{IMG_DIR}/lineareq-picture4.png" alt="🖼️" style="vertical-align:middle;width:16px;height:16px;"></p>
             """
             win = RichTextWindow(title="jhm>一元一次方程>实际问题与一元一次方程", html=html, parent=self)
             win.exec_()
