@@ -107,6 +107,10 @@ class MainWindow(QMainWindow):
                 <p>要搞清楚数的表示方法: 一个三位数的百位数字为a, 十位数字是b, 个位数字为c (其中a, b, c均为整数, 且1≤a≤9, 0≤b≤9, 0≤c≤9) , 则这个三位数表示为100a+10b+c。</p>
                 <h3>(4)行程问题</h3>
                 <p>常用等量关系: <img src="{IMG_DIR}/lineareq-picture4.png" alt="🖼️" style="vertical-align:middle;width:16px;height:16px;"></p>
+                <p>相遇问题: 甲走的路程+乙走的路程=两地之间的距离。</p>
+                <p>追及问题: 同地不同时出发, 前者走的路程=追者走的路程; 同时不同地出发, 前者走的路程+两者相距距离=追者走的路程。</p>
+                <h3>(5)利润问题</h3>
+                <p>常见数量关系: </p>
             """
             win = RichTextWindow(title="jhm>一元一次方程>实际问题与一元一次方程", html=html, parent=self)
             win.exec_()
