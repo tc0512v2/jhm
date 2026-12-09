@@ -82,11 +82,3 @@ class MainWindow(QWidget):
 
         msg = (f"结果: {res_str}{extra}")
         QMessageBox.information(self, "计算结果", msg)
-
-"""
-if __name__ == "__main__":
-    app = QApplication(sys.argv)
-    w = MainWindow()
-    w.show()
-    sys.exit(app.exec_())
-"""
