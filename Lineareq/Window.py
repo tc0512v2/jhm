@@ -117,7 +117,7 @@ class MainWindow(QMainWindow):
                 <p>利息=本金×利率×期数, 本息和=本金+利息=本金+本金×利率×期数。</p>
                 <h3>(8)配套问题</h3>
                 <p>配套物品之间具有的数量关系可以作为列方程的依据。</p>
-                <p>  例如: 每m件A可与n件B配成一套, 若A、B总数刚好配套，则存在等量关系: </p>
+                <p>  例如: 每m件A可与n件B配成一套, 若A、B总数刚好配套，则存在等量关系: <img src="{IMG_DIR}/lineareq-picture6.png" alt="🖼️" style="vertical-align:middle;width:16px;height:16px;"></p>
             """
             win = RichTextWindow(title="jhm>一元一次方程>实际问题与一元一次方程", html=html, parent=self)
             win.exec_()
