@@ -121,3 +121,7 @@ class MainWindow(QMainWindow):
             """
             win = RichTextWindow(title="jhm>一元一次方程>实际问题与一元一次方程", html=html, parent=self)
             win.exec_()
+        elif label=="一元一次方程计算器":
+            from .Calculator import Calculator
+            self.calculator_window = Calculator()
+            self.calculator_window.show()

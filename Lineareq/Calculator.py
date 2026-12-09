@@ -5,7 +5,7 @@ from PyQt5.QtWidgets import (QApplication, QWidget, QFormLayout,
 class Calculator(QWidget):
     def __init__(self):
         super().__init__()
-        self.setWindowTitle("一元一次方程计算器")
+        self.setWindowTitle("jhm>一元一次方程>一元一次方程计算器")
         self.resize(300, 150)
 
         # 主布局：表单 + 按钮 + 结果
